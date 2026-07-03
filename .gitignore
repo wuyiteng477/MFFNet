@@ -1,0 +1,4 @@
+__pycache__/
+*.py[cod]
+.mffnet.bak
+.DS_Store
