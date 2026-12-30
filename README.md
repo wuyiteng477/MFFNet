@@ -2,12 +2,6 @@
 
 MFFNet is a dual-modal object detection model configuration for the multimodal Ultralytics fork used in this repository.
 
-The public module names are:
-
-- `LSFD`, renamed from the original `DRFD`
-- `MFAB`, renamed from the original `C3k2_FMB`
-- `MDCB`, renamed from the original `MRCB`
-
 ## Run After Git Clone
 
 Clone the repository and enter it:
@@ -43,14 +37,6 @@ This command copies:
 - `MFFNet/mffnet_modules.py` to `ultralytics/nn/modules/mffnet.py`
 
 It also patches the Ultralytics model parser so `LSFD`, `MFAB`, and `MDCB` can be read from the YAML file.
-
-## Quick Check
-
-Run this command from the repository root:
-
-```bash
-python -c "from ultralytics import YOLOMM; model = YOLOMM('ultralytics/cfg/models/mm/MFFNet.yaml'); print('MFFNet loaded')"
-```
 
 ## Train
 
